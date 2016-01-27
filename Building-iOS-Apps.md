@@ -1,4 +1,4 @@
-# Importing the Certificate
+## Importing Distribution Certificates
 
 You'll need to get your iPhone Distribution certificate onto your build machine.  You can do this as follows.  The reason for using the command line security tools is that if you remote desktop to your iOS build machine, you will not be able to click on the security prompts that appear when you attempt to give access to specific apps.
 
