@@ -1,3 +1,4 @@
 [[Building iOS Apps]]
-[[Pre Release Check List]]
+
+[[Release Check List]]
 
